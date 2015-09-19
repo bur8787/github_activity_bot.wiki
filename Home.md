@@ -4,7 +4,7 @@ Welcome to the github_activity_bot wiki!
 
 This bot posts your activity in GitHub to Twitter.
 
-In particular, this bot posts the day last pushed to Github.
+In particular, this bot posts the day last pushed to GitHub.
 
 # How to use
 
